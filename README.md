@@ -4,7 +4,7 @@ Logistics management for small carriers: shipments, dispatch, fleet and public t
 
 **Live demo:** https://fleetflow-drab.vercel.app
 
-> **Live demo note:** The Vercel demo uses a browser-side mock API with seeded demo data. The real ASP.NET Core backend is in this repository and runs locally; the hosted demo does not run that backend.
+> **Live demo note:** The hosted demo serves its API from a Vercel function inside this repo (`frontend/api/`): a JavaScript port of the endpoints below, seeded with demo data in memory. The ASP.NET Core + EF Core backend in `backend/` is the full implementation and runs locally; the hosted demo does not run that backend.
 **Stack:** Angular 20, ASP.NET Core 8 Web API, EF Core, PostgreSQL (SQLite for local dev), JWT auth.
 
 ![Dashboard](docs/screenshots/02-dashboard.png)
